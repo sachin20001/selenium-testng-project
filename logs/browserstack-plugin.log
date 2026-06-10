@@ -1,0 +1,4 @@
+16:39:10.643 [AWT-EventQueue-0] INFO  c.b.s.l.BrowserStackRunExtension - gradle
+16:39:10.644 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - null
+16:41:17.985 [AWT-EventQueue-0] INFO  c.b.s.l.BrowserStackRunExtension - gradle
+16:41:17.985 [AWT-EventQueue-0] INFO  com.browserstack.sdk.utils.Helpers - null
